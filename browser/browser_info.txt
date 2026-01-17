@@ -1,0 +1,13 @@
+IBO DO OS - Browser Component
+=============================
+
+Default Browser: Chromium-based
+Version: Latest
+Features:
+- Fast browsing
+- Ad blocker support
+- Extensions support
+- Privacy mode
+- Bookmark sync
+
+Installation: Included in the OS package

@@ -1,0 +1,13 @@
+# IBO DO OS Installer (Windows)
+# Binary placeholder for the installation executable
+# 
+# This installer will:
+# 1. Check system requirements
+# 2. Prepare installation environment
+# 3. Install ibo do os components
+# 4. Configure boot loader
+# 5. Verify installation
+#
+# Filename: ibodoos_installer.exe
+# Size: ~500MB
+# MD5: [hash will be generated during build]
