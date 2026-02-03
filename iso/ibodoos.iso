@@ -1,3 +1,4 @@
-# ibo do os ISO Image
-# This is a placeholder for the bootable ISO image of ibo do os system
-# To create actual ISO: Use tools like mkisofs or xorriso to build from source files
+# ibo do os ISO Image (v1.1)
+# This is a placeholder for the bootable ISO image of ibo do os system.
+# To create an actual ISO, use tools like mkisofs or xorriso to build from source files.
+# Release: 1.1.0
