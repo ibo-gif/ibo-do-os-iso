@@ -34,7 +34,7 @@
 ✓ Regular security updates
 
 ## Versions
-- Current: 1.0.0
+- Current: 1.1.0
 - Release Date: 2026
 - Build: Standard Edition
 
